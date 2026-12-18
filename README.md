@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello, I'm GeckoMccarthy 🏔️
 
-<!--
-**GeckoMccarthy/GeckoMccarthy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Shipping small and often
 
-Here are some ideas to get you started:
+> Hi there! I'm a product engineer who enjoys baking. Enjoys writing Java & Kotlin. ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Building a bot for personal use
+- 📚 Learning Elixir and C
+- 🧪 Exploring Linux
+- Big on synths
+- Usually outside when the weather cooperates
+- databases
+- web performance
+- ⚡ I read changelogs for fun.
+- 💬 Ask me about clean code
+- 🌱 Learning Bulgarian and Hindi
+- Python & pandas, C#, TypeScript & React, Go, Kotlin, SQL & PostgreSQL
+- Japanese & Spanish speaker
+
+_Thanks for reading — feel free to look around._
